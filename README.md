@@ -1,16 +1,23 @@
-## Hi there 👋
+# Alexandre Marques Migiyama
 
-<!--
-**alexandreken6-glitch/alexandreken6-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎵 Criador da **LÚMEN / Lúmen Trap** — trap e rock em português, direto do Japão 🇧🇷🇯🇵
 
-Here are some ideas to get you started:
+Mineiro vivendo no Japão. Da saudade de quem vive longe de casa nasce um som de fé, família e recomeço: ninguém caminha sozinho.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos
+
+- 🎧 **LÚMEN** — álbuns no Spotify, YouTube, Instagram e TikTok
+- 🎰 **Jukeboxia** — jukebox interativa com músicas em 10 estilos e 10 idiomas
+- 🛍️ **LÚMEN Hub** — hub oficial com música, loja e projetos
+- 👕 Merch oficial e e-commerce no Japão
+
+## Links
+
+- Instagram: [@lumen.trap](https://www.instagram.com/lumen.trap)
+- TikTok: [@lumen.trap_](https://www.tiktok.com/@lumen.trap_)
+- YouTube: [@lumen_trap](https://www.youtube.com/@lumen_trap)
+- Spotify: [Lúmen Trap](https://open.spotify.com/artist/6QaFYDGzDQ3aU3luXPfj9o)
+
+---
+
+*Minas na alma, o mundo nas mãos. Até o último show.*
